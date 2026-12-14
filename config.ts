@@ -18,7 +18,7 @@ export default {
 
   database: { // 参考 https://github.com/yunyuyuan/nuxt-blog/wiki/2.4-%E6%B5%8F%E8%A7%88%E9%87%8F%E7%BB%9F%E8%AE%A1
     initialVisitors: 1, // 如果设置成10000，那么发一篇文章立马就有10000个浏览量！
-    visitFromOwner: false // 网站拥有者访问时，是否增加浏览量
+    visitFromOwner: true // 网站拥有者访问时，是否增加浏览量
   },
   algoliaSearch: { // 参考 https://github.com/yunyuyuan/nuxt-blog/wiki/2.5-%E5%85%A8%E7%AB%99%E6%90%9C%E7%B4%A2
     appId: "",
